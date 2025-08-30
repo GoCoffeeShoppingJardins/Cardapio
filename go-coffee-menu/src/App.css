@@ -1,0 +1,9 @@
+.star-filled {
+  color: #10b981 !important;
+  fill: #10b981 !important;
+}
+
+.star-empty {
+  color: #6b7280 !important;
+  fill: none !important;
+}
